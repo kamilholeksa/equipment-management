@@ -12,7 +12,7 @@ import {RoleListDisplayPipe} from '../../../../shared/pipes/role-list-display.pi
 @Component({
   selector: 'app-user-details',
   standalone: true,
-  imports: [DatePipe, MatButton, NgClass, NgForOf, RoleListDisplayPipe],
+  imports: [DatePipe, MatButton, NgClass, RoleListDisplayPipe],
   templateUrl: './user-details.component.html',
   styleUrl: './user-details.component.scss',
 })
@@ -25,7 +25,6 @@ export class UserDetailsComponent implements OnInit {
     private route: ActivatedRoute,
     private dialog: MatDialog,
     private notificationService: NotificationService,
-    private location: Location,
   ) {}
 
   ngOnInit(): void {
