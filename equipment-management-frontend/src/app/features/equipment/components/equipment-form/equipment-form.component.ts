@@ -18,7 +18,7 @@ import { EquipmentStatusEnum } from '../../../../shared/enums/equipment-status.e
 import { EquipmentStatusDisplayPipe } from '../../../../shared/pipes/equipment-status-display.pipe';
 import { NotificationService } from '../../../../core/notification/services/notification.service';
 import { AddressService } from '../../../address/services/address.service';
-import dayjs from 'dayjs';
+import dayjs from 'dayjs/esm';
 import { EquipmentType } from '../../../equipment-type/models/equipment-type.model';
 import { Address } from '../../../address/models/address.model';
 import { Equipment } from '../../models/equipment.model';

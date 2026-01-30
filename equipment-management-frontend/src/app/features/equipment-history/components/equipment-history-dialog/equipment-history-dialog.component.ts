@@ -17,7 +17,6 @@ import { EquipmentHistory } from '../../models/equipment-history.model';
     DatePipe,
     EquipmentStatusDisplayPipe,
     MatCardModule,
-    NgForOf,
   ],
   templateUrl: './equipment-history-dialog.component.html',
   styleUrl: './equipment-history-dialog.component.scss',

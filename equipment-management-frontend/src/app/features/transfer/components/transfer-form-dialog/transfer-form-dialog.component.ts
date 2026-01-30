@@ -32,7 +32,6 @@ import { NgForOf } from '@angular/common';
     ReactiveFormsModule,
     MatOption,
     MatSelect,
-    NgForOf,
   ],
   templateUrl: './transfer-form-dialog.component.html',
   styleUrl: './transfer-form-dialog.component.scss',
